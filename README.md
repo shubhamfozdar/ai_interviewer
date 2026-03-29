@@ -1,4 +1,4 @@
-# 🎙️ AI Interviewer
+# 🎙️ InterviewIQ – Real-Time AI Interview Evaluator  ----------->  AI Interviewer
 
 An intelligent, real-time AI-powered interview system that evaluates students on their projects using live audio, optional screen capture via OCR, adaptive follow-up questions, and a detailed scoring report — all over WebSocket.
 
